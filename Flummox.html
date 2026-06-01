@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Flummox Effect | Official Streetwear Store</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- Google Fonts for Gothic/Streetwear vibe -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Space Grotesk', sans-serif;
+            background-color: #0b0b0b;
+        }
+        .gothic-title {
+            font-family: 'Cinzel', serif;
+        }
+    </style>
+</head>
+<body class="text-gray-100 antialiased selection:bg-white selection:text-black">
+
+    <!-- 1. HEADER & NAVIGATION -->
+    <header class="sticky top-0 z-50 bg-[#0b0b0b]/90 backdrop-blur-md border-b border-zinc-800">
+        <div class="max-w-7xl px-6 h-20 flex items-center justify-between mx-auto">
+            <a href="#" class="gothic-title text-xl tracking-widest font-bold text-white">
+                FLUMMOX<span class="text-zinc-500">®</span>
+            </a>
+            <nav class="hidden md:flex space-x-8 text-sm font-medium uppercase tracking-wider text-zinc-400">
+                <a href="#hero" class="hover:text-white transition-colors">Home</a>
+                <a href="#products" class="hover:text-white transition-colors">Collections</a>
+                <a href="#about" class="hover:text-white transition-colors">About</a>
+                <a href="#why-us" class="hover:text-white transition-colors">Philosophy</a>
+                <a href="#contact" class="hover:text-white transition-colors">Connect</a>
+            </nav>
+            <div>
+                <a href="https://web.facebook.com/profile.php?id=100067510463347" target="_blank" class="border border-white px-5 py-2 text-xs uppercase tracking-widest font-medium hover:bg-white hover:text-black transition-all duration-300">
+                    Visit FB Page
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 2. HERO SECTION -->
+    <section id="hero" class="relative min-h-[90vh] flex items-center justify-center bg-radial from-zinc-900 to-[#0b0b0b] px-6 overflow-hidden">
+        <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#fff_1px,transparent_1px)] [background-size:16px_16px]"></div>
+        <div class="relative z-10 text-center max-w-3xl mx-auto">
+            <span class="text-xs uppercase tracking-[0.3em] text-zinc-500 font-bold block mb-4">The Flummox Effect</span>
+            <h1 class="gothic-title text-4xl sm:text-6xl md:text-7xl font-bold tracking-tight text-white mb-6 leading-tight">
+                NO BROKEN HEARTS ALLOWED <br>
+            </h1>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                <a href="#products" class="w-full sm:w-auto bg-white text-black px-8 py-4 text-xs font-bold uppercase tracking-widest hover:bg-zinc-200 transition-all text-center">
+                    Explore
+                </a>
+                <a href="#about" class="w-full sm:w-auto border border-zinc-700 hover:border-white px-8 py-4 text-xs font-bold uppercase tracking-widest text-white transition-all text-center">
+                    Our Philosophy
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. PRODUCTS SECTION (IMAGE GALLERY) -->
+    <section id="products" class="py-24 px-6 max-w-7xl mx-auto border-t border-zinc-900">
+        <div class="mb-16 flex flex-col md:flex-row md:items-end justify-between gap-4">
+            <div>
+                <span class="text-xs uppercase tracking-widest text-zinc-500 font-bold block mb-2">// CURRENT DROP</span>
+                <h2 class="gothic-title text-3xl md:text-4xl font-bold text-white tracking-wide">THE ARCHIVE ARCHETYPE</h2>
+            </div>
+            <p class="text-zinc-400 text-sm max-w-sm">
+                Each garment serves as a canvas displaying striking visual narratives, limited textures, and alternative layouts.
+            </p>
+        </div>
+
+        <!-- Product Grid -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-12">
+            
+            <!-- Item 1 -->
+            <div class="group">
+                <div class="bg-zinc-900/50 aspect-square overflow-hidden border border-zinc-800 flex items-center justify-center p-4">
+                    <img src="c:\Users\Rhen\Downloads\Accid Wash.jpg" alt="Flummox Bleached Acid Tees" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                </div>
+                <div class="mt-4 flex justify-between items-start">
+                    <div>
+                        <h3 class="text-sm font-medium text-white uppercase tracking-wider">Acid-Wash Monogram Tee</h3>
+                        <p class="text-xs text-zinc-500 mt-1">Dual Bleach Blend Texture</p>
+                    </div>
+                    <span class="text-xs font-semibold px-2 py-1 bg-zinc-900 border border-zinc-800 text-zinc-400">Exclusive</span>
+                </div>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="group">
+                <div class="bg-zinc-900/50 aspect-square overflow-hidden border border-zinc-800 flex items-center justify-center p-4">
+                    <img src="c:\Users\Rhen\Downloads\Jorts.jpg" alt="Flummox Denim Shorts" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                </div>
+                <div class="mt-4 flex justify-between items-start">
+                    <div>
+                        <h3 class="text-sm font-medium text-white uppercase tracking-wider">Gothic Script Denim Jorts</h3>
+                        <p class="text-xs text-zinc-500 mt-1">Heavyweight Stonewash Blue</p>
+                    </div>
+                    <span class="text-xs font-semibold px-2 py-1 bg-zinc-900 border border-zinc-800 text-zinc-400">Limited</span>
+                </div>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="group">
+                <div class="bg-zinc-900/50 aspect-square overflow-hidden border border-zinc-800 flex items-center justify-center p-4">
+                    <img src="c:\Users\Rhen\Downloads\Mesh Jersey.jpg" alt="Flummox Jersey" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                </div>
+                <div class="mt-4 flex justify-between items-start">
+                    <div>
+                        <h3 class="text-sm font-medium text-white uppercase tracking-wider">"No Time For Games" Mesh Jersey</h3>
+                        <p class="text-xs text-zinc-500 mt-1">Heavy Mesh Core Black 444</p>
+                    </div>
+                    <span class="text-xs font-semibold px-2 py-1 bg-zinc-900 border border-zinc-800 text-zinc-400">Hot</span>
+                </div>
+            </div>
+
+            <!-- Item 4 -->
+            <div class="group">
+                <div class="bg-zinc-900/50 aspect-square overflow-hidden border border-zinc-800 flex items-center justify-center p-4">
+                    <img src="c:\Users\Rhen\Downloads\Mater Dei.jpg" alt="Flummox Mater Dei Graphic Tee" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                </div>
+                <div class="mt-4 flex justify-between items-start">
+                    <div>
+                        <h3 class="text-sm font-medium text-white uppercase tracking-wider">"Mater Dei" Renaissance Tee</h3>
+                        <p class="text-xs text-zinc-500 mt-1">Vintage Oversized Off-White</p>
+                    </div>
+                    <span class="text-xs font-semibold px-2 py-1 bg-zinc-900 border border-zinc-800 text-zinc-400">Premium</span>
+                </div>
+            </div>
+
+            <!-- Item 5 -->
+            <div class="group">
+                <div class="bg-zinc-900/50 aspect-square overflow-hidden border border-zinc-800 flex items-center justify-center p-4">
+                    <img src="c:\Users\Rhen\Downloads\Shawty We Trust.jpg" alt="Flummox Plaid Shawty Shirt" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                </div>
+                <div class="mt-4 flex justify-between items-start">
+                    <div>
+                        <h3 class="text-sm font-medium text-white uppercase tracking-wider">"In Shawty We Trust" Plaid Button-Up</h3>
+                        <p class="text-xs text-zinc-500 mt-1">Grid Pattern with Orange Decals</p>
+                    </div>
+                    <span class="text-xs font-semibold px-2 py-1 bg-zinc-900 border border-zinc-800 text-zinc-400">Restocked</span>
+                </div>
+            </div>
+
+            <!-- Item 6 -->
+            <div class="group">
+                <div class="bg-zinc-900/50 aspect-square overflow-hidden border border-zinc-800 flex items-center justify-center p-4">
+                    <img src="c:\Users\Rhen\Downloads\J'adore la mer.jpg" alt="Flummox J'adore La Mer Tee" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                </div>
+                <div class="mt-4 flex justify-between items-start">
+                    <div>
+                        <h3 class="text-sm font-medium text-white uppercase tracking-wider">"J'adore La Mer" Abstract Knit Tee</h3>
+                        <p class="text-xs text-zinc-500 mt-1">Pastel Blue and Floral Accent</p>
+                    </div>
+                    <span class="text-xs font-semibold px-2 py-1 bg-zinc-900 border border-zinc-800 text-zinc-400">Limited</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 4. ABOUT SECTION -->
+    <section id="about" class="py-24 bg-zinc-950 px-6 border-t border-zinc-900">
+        <div class="max-w-4xl mx-auto text-center">
+            <span class="text-xs uppercase tracking-widest text-zinc-500 font-bold block mb-4">// THE CONTEXT</span>
+            <h2 class="gothic-title text-3xl md:text-5xl font-bold text-white mb-6 tracking-wide">ABOUT THE FLUMMOX EFFECT</h2>
+            <p class="text-zinc-400 text-base md:text-lg leading-relaxed max-w-2xl mx-auto">
+                To "flummox" means to perplex or be wilder completely. Our brand converts that exact state of modern confusion into tangible cut-and-sew street garments. We reject the generic, linear fashion formats to give you chaotic, expressive, and avant-garde items that turn heads and challenge styles.
+            </p>
+        </div>
+    </section>
+
+    <!-- 5. WHY CHOOSE US (PHILOSOPHY) SECTION -->
+    <section id="why-us" class="py-24 px-6 max-w-7xl mx-auto">
+        <div class="text-center mb-16">
+            <span class="text-xs uppercase tracking-widest text-zinc-500 font-bold block mb-2">// MANUFACTURING STANDARDS</span>
+            <h2 class="gothic-title text-3xl font-bold text-white tracking-wide">GARMENT SPECIFICATIONS</h2>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="p-8 bg-zinc-900/30 border border-zinc-800 rounded-sm">
+                <div class="text-white font-bold text-lg mb-3 uppercase tracking-wider">01 / Curated Fits</div>
+                <p class="text-zinc-400 text-sm leading-relaxed">
+                    Custom boxy drop-shoulder shapes designed specifically to hang perfectly, offering relaxed styling options across custom cuts.
+                </p>
+            </div>
+            <div class="p-8 bg-zinc-900/30 border border-zinc-800 rounded-sm">
+                <div class="text-white font-bold text-lg mb-3 uppercase tracking-wider">02 / Raw Aesthetics</div>
+                <p class="text-zinc-400 text-sm leading-relaxed">
+                    From complex multi-tonal acid treatments to screen prints featuring custom gothic typefaces, we ensure individual variations in texture.
+                </p>
+            </div>
+            <div class="p-8 bg-zinc-900/30 border border-zinc-800 rounded-sm">
+                <div class="text-white font-bold text-lg mb-3 uppercase tracking-wider">03 / Verified Drops</div>
+                <p class="text-zinc-400 text-sm leading-relaxed">
+                    We keep print batches hyper-limited. Once a specific graphic or color variant sells out, it safely transitions straight into our secure design vault.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. TESTIMONIALS SECTION -->
+    <section class="py-20 bg-zinc-950 px-6 border-y border-zinc-900">
+        <div class="max-w-5xl mx-auto">
+            <h3 class="gothic-title text-center text-zinc-500 tracking-widest text-xs uppercase mb-12">// THE COMMUNITY VOICES</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <blockquote class="border-l-2 border-zinc-700 pl-6 py-2">
+                    <p class="text-zinc-300 text-sm italic">"The texture on the acid wash monogram tee feels incredibly premium in hand. The boxy cut perfectly matches high-end local streetwear aesthetics."</p>
+                    <cite class="text-xs font-bold text-white uppercase tracking-wider block mt-4 not-italic">— @vince.bma</cite>
+                </blockquote>
+                <blockquote class="border-l-2 border-zinc-700 pl-6 py-2">
+                    <p class="text-zinc-300 text-sm italic">"Copped the script denim jorts last drop. Heavyweight denim that actually holds its structure. Completely changed up my rotation."</p>
+                    <cite class="text-xs font-bold text-white uppercase tracking-wider block mt-4 not-italic">— @claudia_style</cite>
+                </blockquote>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. CONTACT / INQUIRY SECTION -->
+    <section id="contact" class="py-24 px-6 max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+            <div>
+                <span class="text-xs uppercase tracking-widest text-zinc-500 font-bold block mb-2">// ORDER & SECURE GRABS</span>
+                <h2 class="gothic-title text-3xl md:text-4xl font-bold text-white tracking-wide mb-6">READY TO STEP IN?</h2>
+                <p class="text-zinc-400 text-sm mb-8 leading-relaxed">
+                    Currently, our stock inventory processing occurs securely via our official Facebook community page. Fill out your interest details or hop right onto our direct inbox channels to lock down your sizes before drops clear out.
+                </p>
+                <div class="space-y-4 text-sm text-zinc-400">
+                    <p class="flex items-center"><span class="text-white font-bold mr-3 uppercase w-20">Facebook:</span> <a href="https://web.facebook.com/profile.php?id=100067510463347" target="_blank" class="underline hover:text-white transition">The Flummox Effect</a></p>
+                    <p class="flex items-center"><span class="text-white font-bold mr-3 uppercase w-20">Location:</span> Plaridel Bulacan, Philippines</p>
+                    <p class="flex items-center"><span class="text-white font-bold mr-3 uppercase w-20">Availability:</span> 8:00 AM - 9:00 PM PHT</p>
+                </div>
+            </div>
+
+            <!-- Inquiry Form -->
+            <div class="bg-zinc-900/40 border border-zinc-800 p-8 rounded-sm">
+                <form action="#" method="POST" class="space-y-6" onsubmit="event.preventDefault(); alert('Inquiry Simulation: Securely redirecting order coordinates to Facebook infrastructure!');">
+                    <div>
+                        <label class="block text-xs uppercase tracking-widest text-zinc-400 font-bold mb-2">Full Name</label>
+                        <input type="text" required class="w-full bg-[#0b0b0b] border border-zinc-800 focus:border-white focus:outline-none text-sm px-4 py-3 text-white tracking-wide">
+                    </div>
+                    <div>
+                        <label class="block text-xs uppercase tracking-widest text-zinc-400 font-bold mb-2">Email Address</label>
+                        <input type="email" required class="w-full bg-[#0b0b0b] border border-zinc-800 focus:border-white focus:outline-none text-sm px-4 py-3 text-white tracking-wide">
+                    </div>
+                    <div>
+                        <label class="block text-xs uppercase tracking-widest text-zinc-400 font-bold mb-2">Requested Item & Size</label>
+                        <select class="w-full bg-[#0b0b0b] border border-zinc-800 focus:border-white focus:outline-none text-sm px-4 py-3 text-zinc-400 tracking-wide">
+                            <option>Acid-Wash Monogram Tee</option>
+                            <option>Gothic Script Denim Jorts</option>
+                            <option>"No Time For Games" Mesh Jersey</option>
+                            <option>"Mater Dei" Renaissance Tee</option>
+                            <option>"In Shawty We Trust" Plaid Button-Up</option>
+                            <option>"J'adore La Mer" Abstract Knit Tee</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="w-full bg-white text-black font-bold text-xs uppercase tracking-widest py-4 hover:bg-zinc-200 transition-all">
+                        Submit Order Intent
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-black py-8 px-6 text-center text-xs text-zinc-600 border-t border-zinc-900">
+        <p>© 2021 THE FLUMMOX EFFECT. All Imagery Rights Retained by Original Creators.</p>
+    </footer>
+
+</body>
+</html>
